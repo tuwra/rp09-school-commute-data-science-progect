@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commute &amp; Sleep</title>
+  <meta name="description" content="Is a longer commute to school associated with fewer hours of sleep?">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      var t = localStorage.getItem('cs-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#idea" aria-label="Commute &amp; Sleep, home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="7" cy="23" r="4" class="mk-home"/>
+          <path d="M7 23 C 14 23, 14 9, 25 9" class="mk-route"/>
+          <path d="M25 3.5a5.5 5.5 0 1 0 4.6 8.5 4.4 4.4 0 0 1-4.6-8.5z" class="mk-moon"/>
+        </svg>
+        <span>Commute &amp; Sleep</span>
+      </a>
+      <nav class="nav" aria-label="Pages">
+        <a href="#idea" data-page="idea">Idea</a>
+        <a href="#data" data-page="data">Data</a>
+        <a href="#results" data-page="results">Results</a>
+        <a href="#conclusion" data-page="conclusion">Conclusion</a>
+      </nav>
+      <button class="theme" type="button" aria-label="Switch colour theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="theme__sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="theme__moon"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ IDEA ============ -->
+    <section class="page" id="page-idea" data-page="idea" aria-labelledby="h-idea">
+      <div class="hero">
+        <div class="wrap hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow">Data science research project</p>
+            <h1 id="h-idea" class="hero__title">Commute <span class="amp">&amp;</span> Sleep</h1>
+            <p class="label hero__label">Data question</p>
+            <p class="hero__lede">Is a longer commute to school associated with fewer hours of sleep?</p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#results">See the results</a>
+              <a class="btn btn--ghost" href="#data">About the data</a>
+            </div>
+          </div>
+          <div class="hero__art" aria-hidden="true">
+            <svg viewBox="0 0 360 360" class="route-art">
+              <rect x="0" y="0" width="360" height="360" rx="28" class="ra-bg"/>
+              <g class="ra-grid">
+                <path d="M0 90H360M0 180H360M0 270H360M90 0V360M180 0V360M270 0V360"/>
+              </g>
+              <path d="M70 290 C 70 200, 150 220, 170 160 S 250 90, 290 80" class="ra-path"/>
+              <circle cx="70" cy="290" r="14" class="ra-home"/>
+              <rect x="276" y="66" width="28" height="28" rx="6" class="ra-school"/>
+              <path d="M300 250a34 34 0 1 0 28 52 27 27 0 0 1-28-52z" class="ra-moon"/>
+              <circle cx="246" cy="232" r="3" class="ra-star"/>
+              <circle cx="320" cy="214" r="2.4" class="ra-star"/>
+              <circle cx="268" cy="316" r="2" class="ra-star"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="split">
+          <article class="block">
+            <h2 class="block__h">The problem</h2>
+            <p>Students who live far from school spend more time on the road every morning. We wanted to know if that time comes out of their sleep on school nights.</p>
+          </article>
+          <article class="block">
+            <h2 class="block__h">Who it is for</h2>
+            <p>High school students and their families, and school staff who plan start times and school bus routes.</p>
+          </article>
+        </div>
+
+        <section class="team" aria-labelledby="h-team">
+          <h2 id="h-team" class="section-h">The team</h2>
+          <ul class="team__grid">
+            <li class="person"><span class="person__ini" aria-hidden="true">AA</span><span class="person__name">Abdulaziz AL-Lwaiheq</span><span class="person__role">Data lead</span></li>
+            <li class="person"><span class="person__ini" aria-hidden="true">RA</span><span class="person__name">Raeed Alotaibi</span><span class="person__role">Data analyst</span></li>
+            <li class="person"><span class="person__ini" aria-hidden="true">KA</span><span class="person__name">Khalid Alzamil</span><span class="person__role">Website designer</span></li>
+            <li class="person"><span class="person__ini" aria-hidden="true">KA</span><span class="person__name">Khalid Alfawzan</span><span class="person__role">Story and poster lead</span></li>
+          </ul>
+        </section>
+
+        <nav class="pager" aria-label="Next page">
+          <span></span>
+          <a class="pager__next" href="#data"><small>Next</small>Data</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ============ DATA ============ -->
+    <section class="page" id="page-data" data-page="data" aria-labelledby="h-data" hidden>
+      <div class="wrap">
+        <header class="page-head">
+          <p class="eyebrow">Data</p>
+          <h1 id="h-data" class="page-title">Where the numbers come from</h1>
+          <p class="page-lede"><span class="label label--inline">Source</span> Ready dataset 3 (school commute survey) from the Tuwaiq Data Science Practical Project, first semester 1448 AH.</p>
+        </header>
+
+        <div class="data-grid">
+          <aside class="sample">
+            <p class="label">Sample</p>
+            <dl class="sample__list">
+              <div><dt>Population:</dt><dd>high school students in Riyadh.</dd></div>
+              <div><dt>Sample:</dt><dd>the students who answered the survey.</dd></div>
+            </dl>
+            <p class="sample__flow">93 answers, 3 duplicates removed, <strong class="sample__n">n = 90</strong>.</p>
+            <p class="sample__note">We cannot generalise to students outside Riyadh or to younger students.</p>
+          </aside>
+
+          <aside class="privacy">
+            <svg class="privacy__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+            <p class="label">Privacy</p>
+            <p>There are no names in the data. The response number was used only to find duplicates and then removed. District is a large area, so no single student can be identified.</p>
+          </aside>
+        </div>
+
+        <section class="dict" aria-labelledby="h-dict">
+          <h2 id="h-dict" class="section-h">Data dictionary</h2>
+          <div class="table-wrap">
+            <table class="table">
+              <thead>
+                <tr><th scope="col">Column</th><th scope="col">Type</th><th scope="col">Unit</th><th scope="col">Description</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row"><code>grade</code></th><td data-label="Type">text (category)</td><td data-label="Unit">none</td><td data-label="Description">School year: first, second or third secondary</td></tr>
+                <tr><th scope="row"><code>district</code></th><td data-label="Type">text (category)</td><td data-label="Unit">none</td><td data-label="Description">Part of Riyadh the student lives in</td></tr>
+                <tr><th scope="row"><code>transport_mode</code></th><td data-label="Type">text (category)</td><td data-label="Unit">none</td><td data-label="Description">How the student gets to school</td></tr>
+                <tr><th scope="row"><code>distance_km</code></th><td data-label="Type">decimal</td><td data-label="Unit">km</td><td data-label="Description">Distance from home to school</td></tr>
+                <tr class="is-key"><th scope="row"><code>commute_min</code></th><td data-label="Type">number</td><td data-label="Unit">minutes</td><td data-label="Description">Time of the trip to school</td></tr>
+                <tr><th scope="row"><code>wake_up_hour</code></th><td data-label="Type">decimal</td><td data-label="Unit">hour (5.5 = 5:30)</td><td data-label="Description">Time the student wakes up</td></tr>
+                <tr class="is-key"><th scope="row"><code>sleep_hours</code></th><td data-label="Type">decimal</td><td data-label="Unit">hours</td><td data-label="Description">Hours of sleep on a school night</td></tr>
+                <tr><th scope="row"><code>late_this_month</code></th><td data-label="Type">0 or 1</td><td data-label="Unit">none</td><td data-label="Description">1 = was late to school this month</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="legend"><span class="legend__dot" aria-hidden="true"></span>The two columns in the data question</p>
+        </section>
+
+        <nav class="pager" aria-label="Previous and next page">
+          <a class="pager__prev" href="#idea"><small>Back</small>Idea</a>
+          <a class="pager__next" href="#results"><small>Next</small>Results</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ============ RESULTS ============ -->
+    <section class="page" id="page-results" data-page="results" aria-labelledby="h-results" hidden>
+      <div class="wrap">
+        <header class="page-head">
+          <p class="eyebrow">Results</p>
+          <h1 id="h-results" class="page-title">What the survey shows</h1>
+        </header>
+
+        <div class="stats">
+          <article class="stat">
+            <p class="stat__num">22 <span class="stat__unit">min</span></p>
+            <p class="stat__text">Median trip to school (n = 90). We use the median because a few long trips pull the mean up to 24 minutes.</p>
+          </article>
+          <article class="stat stat--feature">
+            <p class="stat__num">r = -0.54</p>
+            <p class="stat__text">A longer commute is associated with less sleep (n = 84).</p>
+          </article>
+          <article class="stat">
+            <p class="stat__num">35 <span class="stat__unit">min</span></p>
+            <p class="stat__text">Median trip for school bus riders, more than twice the 15 minutes of students who walk.</p>
+          </article>
+        </div>
+
+        <div class="charts">
+          <figure class="chart">
+            <div class="chart__paper"><img src="chart1.png" width="1200" height="750" alt="Histogram of commute time in minutes for 90 students, with a dashed line at the median of 22 minutes." loading="lazy"></div>
+            <figcaption>How long is the trip to school? n = 90. Source: Tuwaiq dataset 3 (school commute survey).</figcaption>
+          </figure>
+          <figure class="chart">
+            <div class="chart__paper"><img src="chart2.png" width="1200" height="750" alt="Bar chart of median commute time for each transport mode." loading="lazy"></div>
+            <figcaption>Median commute time by transport mode. n = 90. Source: Tuwaiq dataset 3 (school commute survey).</figcaption>
+          </figure>
+          <figure class="chart">
+            <div class="chart__paper"><img src="chart3.png" width="1200" height="750" alt="Scatter plot of commute time against hours of sleep with a downward trend line." loading="lazy"></div>
+            <figcaption>Longer commute is associated with less sleep. n = 84. Source: Tuwaiq dataset 3 (school commute survey).</figcaption>
+          </figure>
+        </div>
+
+        <div class="analysis">
+          <article class="prose">
+            <h2 class="prose__h">Relationship</h2>
+            <p>In 84 students, a longer commute is associated with less sleep (r = -0.54, a moderate link). The trend line drops about 25 minutes of sleep for every extra 10 minutes on the road (slope = -0.041 hours per minute). One answer says 19 hours of sleep, which is impossible on a school night. With that answer kept, r falls to -0.30 (n = 85), so the main result leaves it out and we show both.</p>
+          </article>
+
+          <article class="prose">
+            <h2 class="prose__h">Confounder: distance</h2>
+            <p>Distance moves with both variables: r = 0.80 with commute time and r = -0.52 with sleep. Inside each distance group the link changes. For students within 5 km, r = -0.21 (n = 34). For 5 to 10 km, r = -0.13 (n = 29). Only students more than 10 km away show a strong link, r = -0.60 (n = 20). So much of the overall pattern comes from distance.</p>
+
+            <div class="groups" role="img" aria-label="Strength of the link inside each distance group">
+              <div class="group"><span class="group__name">within 5 km</span><span class="group__bar"><i style="--w:.21"></i></span><span class="group__val">r = -0.21 <small>(n = 34)</small></span></div>
+              <div class="group"><span class="group__name">5 to 10 km</span><span class="group__bar"><i style="--w:.13"></i></span><span class="group__val">r = -0.13 <small>(n = 29)</small></span></div>
+              <div class="group group--strong"><span class="group__name">more than 10 km</span><span class="group__bar"><i style="--w:.60"></i></span><span class="group__val">r = -0.60 <small>(n = 20)</small></span></div>
+            </div>
+          </article>
+        </div>
+
+        <nav class="pager" aria-label="Previous and next page">
+          <a class="pager__prev" href="#data"><small>Back</small>Data</a>
+          <a class="pager__next" href="#conclusion"><small>Next</small>Conclusion</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ============ CONCLUSION ============ -->
+    <section class="page" id="page-conclusion" data-page="conclusion" aria-labelledby="h-conclusion" hidden>
+      <div class="wrap">
+        <header class="page-head">
+          <p class="eyebrow">Conclusion</p>
+          <h1 id="h-conclusion" class="page-title">What we can say, and what we cannot</h1>
+        </header>
+
+        <div class="verdict">
+          <article class="vbox vbox--claim">
+            <p class="label">Claim</p>
+            <p class="vbox__lead">Students with a longer trip to school tend to sleep less on school nights.</p>
+          </article>
+          <article class="vbox vbox--evidence">
+            <p class="label">Evidence</p>
+            <p>In 84 students the link is r = -0.54, about 25 fewer minutes of sleep for each extra 10 minutes of commute, and bus riders have the longest trip (median 35 minutes).</p>
+          </article>
+          <article class="vbox vbox--limits">
+            <p class="label">Limitations</p>
+            <p>The 90 answers are self-reported by high school students in Riyadh, and the link is strong only for students who live more than 10 km away, so distance explains much of it. This is a survey, not an experiment, so commute time is associated with less sleep; the data cannot show that it causes it.</p>
+          </article>
+        </div>
+
+        <nav class="pager" aria-label="Previous page and start">
+          <a class="pager__prev" href="#results"><small>Back</small>Results</a>
+          <a class="pager__next" href="#idea"><small>Start again</small>Idea</a>
+        </nav>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>Data Science RP09 | Tuwaiq | First semester 1448 AH | Data: Tuwaiq dataset 3 (school commute survey)</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
